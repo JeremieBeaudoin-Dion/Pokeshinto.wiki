@@ -1,0 +1,3 @@
+# Pokeshinto Wiki!
+
+in construction...
