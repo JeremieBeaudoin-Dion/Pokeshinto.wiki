@@ -10,7 +10,7 @@ When dizzy, the combatant has its statistics reduced by 20%.
 
 ## Pain
 
-Every turn the combatant is pained, it receives 5% of its maxHP + 5% of its currentHP as damage.
+As soon as the combatant is pained, it receives for 5 turns 5% of its maxHP + 5% of its currentHP as damage.
 
 ## Seal
 
