@@ -6,7 +6,7 @@ When stunned, the combatant is unable to act for one turn.
 
 ## Dizzy
 
-When dizzy, the combatant has its statistics reduced by 20%.
+When dizzy, the combatant has its statistics reduced by 20% until it meditates.
 
 ## Pain
 
